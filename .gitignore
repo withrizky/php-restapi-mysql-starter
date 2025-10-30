@@ -1,0 +1,31 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Vendor dependencies
+/vendor/
+
+# Composer lock file (optional)
+composer.lock
+
+# Logs & cache
+*.log
+*.cache
+*.tmp
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.bak
+*.swp
+
+# PHPUnit
+/phpunit.xml
+/.phpunit.result.cache
+
+# Node / Frontend (kalau nanti ada UI)
+node_modules/
+dist/
